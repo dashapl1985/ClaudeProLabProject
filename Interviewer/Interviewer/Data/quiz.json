@@ -1,0 +1,54 @@
+{
+  "languages": [
+    { "id": "csharp", "name": "C#", "emoji": "🟣", "tagline": "Enterprise-grade, with a NuGet package for everything." },
+    { "id": "python", "name": "Python", "emoji": "🐍", "tagline": "Readable, relaxed, and imports joy." },
+    { "id": "javascript", "name": "JavaScript", "emoji": "🟨", "tagline": "Chaotic good. undefined is not a function." },
+    { "id": "rust", "name": "Rust", "emoji": "🦀", "tagline": "Strict outside, panics inside." }
+  ],
+  "polyglot": { "name": "Polyglot", "emoji": "🌐", "tagline": "Can't commit to one language - or one relationship." },
+  "hybrids": [
+    { "languages": ["csharp", "python"], "tagline": "Strongly typed on weekdays, duck typed on weekends." },
+    { "languages": ["csharp", "javascript"], "tagline": "TypeScript in disguise." },
+    { "languages": ["csharp", "rust"], "tagline": "Type-safe, memory-safe, fun-safe." },
+    { "languages": ["python", "javascript"], "tagline": "Scripts first, asks questions never." },
+    { "languages": ["python", "rust"], "tagline": "Slow and chill until it's time to be blazing fast." },
+    { "languages": ["javascript", "rust"], "tagline": "Rewrites the frontend in WebAssembly for fun." }
+  ],
+  "questions": [
+    { "text": "Your desk is...", "answers": [
+      { "text": "Organized into labeled folders", "language": "csharp" },
+      { "text": "Clean, with one nice plant", "language": "python" },
+      { "text": "Chaos, but I know where everything is", "language": "javascript" },
+      { "text": "Every item has exactly one owner", "language": "rust" } ] },
+    { "text": "A friend asks for help moving. You...", "answers": [
+      { "text": "Make a project plan with milestones", "language": "csharp" },
+      { "text": "Show up with snacks and good vibes", "language": "python" },
+      { "text": "Say yes to three friends on the same day", "language": "javascript" },
+      { "text": "Insist on checking every box before it leaves the house", "language": "rust" } ] },
+    { "text": "Your favorite way to learn something new:", "answers": [
+      { "text": "Official documentation, start to finish", "language": "csharp" },
+      { "text": "A short tutorial and then just try it", "language": "python" },
+      { "text": "Copy from Stack Overflow, figure it out later", "language": "javascript" },
+      { "text": "Read the spec, then argue with the compiler", "language": "rust" } ] },
+    { "text": "Pick a weekend activity:", "answers": [
+      { "text": "Building a LEGO Technic set", "language": "csharp" },
+      { "text": "Hiking with a podcast", "language": "python" },
+      { "text": "Trying five new hobbies at once", "language": "javascript" },
+      { "text": "Rock climbing - safety gear triple-checked", "language": "rust" } ] },
+    { "text": "Something breaks at 2 AM. You...", "answers": [
+      { "text": "Attach the debugger and step through calmly", "language": "csharp" },
+      { "text": "Add print statements everywhere", "language": "python" },
+      { "text": "Refresh the page and hope", "language": "javascript" },
+      { "text": "Nothing breaks. It was proven at compile time.", "language": "rust" } ] },
+    { "text": "Your ideal team meeting is...", "answers": [
+      { "text": "Structured agenda, clear action items", "language": "csharp" },
+      { "text": "Short, friendly, done in 15 minutes", "language": "python" },
+      { "text": "A meeting? We just ship.", "language": "javascript" },
+      { "text": "A long debate about ownership", "language": "rust" } ] },
+    { "text": "Your approach to a new recipe:", "answers": [
+      { "text": "Follow it exactly, measuring every gram", "language": "csharp" },
+      { "text": "Skim it, then improvise a little", "language": "python" },
+      { "text": "Start cooking, read the recipe halfway through", "language": "javascript" },
+      { "text": "Verify every ingredient's expiry date before starting", "language": "rust" } ] }
+  ]
+}

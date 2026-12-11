@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Interviewer.Tests/Interviewer.Tests.csproj" />
+  <Project Path="Interviewer/Interviewer.csproj" />
+</Solution>

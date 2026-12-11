@@ -1,0 +1,8 @@
+# Personal Claude Code / tool settings
+*.local.json
+CLAUDE.local.md
+
+# .NET build output and IDE files
+bin/
+obj/
+.vs/

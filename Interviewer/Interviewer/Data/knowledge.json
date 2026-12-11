@@ -1,0 +1,158 @@
+{
+  "ratings": [
+    { "minPercent": 100, "title": "{language} Guru", "tagline": "You could write the compiler." },
+    { "minPercent": 70, "title": "{language} Pro", "tagline": "Ship it - you know what you're doing." },
+    { "minPercent": 40, "title": "{language} Apprentice", "tagline": "Solid basics, a few docs away from greatness." },
+    { "minPercent": 0, "title": "{language} Newbie", "tagline": "Everyone starts somewhere. Hello, World!" }
+  ],
+  "languages": {
+    "csharp": [
+      { "text": "What does int? mean?", "answers": [
+        { "text": "A nullable int", "correct": true },
+        { "text": "An optional parameter" },
+        { "text": "An int that may throw" },
+        { "text": "A pointer to an int" } ] },
+      { "text": "Which statement guarantees Dispose() is called at the end of a block?", "answers": [
+        { "text": "using", "correct": true },
+        { "text": "lock" },
+        { "text": "fixed" },
+        { "text": "checked" } ] },
+      { "text": "What is the default value of a bool field?", "answers": [
+        { "text": "false", "correct": true },
+        { "text": "true" },
+        { "text": "null" },
+        { "text": "There is none - it must be assigned" } ] },
+      { "text": "Which of these is a value type?", "answers": [
+        { "text": "A struct", "correct": true },
+        { "text": "A class" },
+        { "text": "string" },
+        { "text": "object" } ] },
+      { "text": "What does LINQ's Where return before you enumerate it?", "answers": [
+        { "text": "A lazy sequence - nothing has run yet", "correct": true },
+        { "text": "A List<T> with the filtered items" },
+        { "text": "An array" },
+        { "text": "A bool" } ] },
+      { "text": "What does marking a method async let you use inside it?", "answers": [
+        { "text": "The await keyword", "correct": true },
+        { "text": "Unsafe pointers" },
+        { "text": "Automatic multithreading" },
+        { "text": "Global variables" } ] },
+      { "text": "How do you compare two strings ignoring case?", "answers": [
+        { "text": "string.Equals(a, b, StringComparison.OrdinalIgnoreCase)", "correct": true },
+        { "text": "a == b" },
+        { "text": "a.Equals(b)" },
+        { "text": "a.CompareTo(b) == 0" } ] }
+    ],
+    "python": [
+      { "text": "What does len([1, [2, 3]]) return?", "answers": [
+        { "text": "2", "correct": true },
+        { "text": "3" },
+        { "text": "1" },
+        { "text": "It raises a TypeError" } ] },
+      { "text": "Which of these is immutable?", "answers": [
+        { "text": "tuple", "correct": true },
+        { "text": "list" },
+        { "text": "dict" },
+        { "text": "set" } ] },
+      { "text": "What does print(3 // 2) output?", "answers": [
+        { "text": "1", "correct": true },
+        { "text": "1.5" },
+        { "text": "2" },
+        { "text": "1.0" } ] },
+      { "text": "What's the catch with def add(item, items=[])?", "answers": [
+        { "text": "The same list is shared between calls", "correct": true },
+        { "text": "Default arguments can't be lists" },
+        { "text": "items is always empty" },
+        { "text": "It's a syntax error" } ] },
+      { "text": "Which keyword turns a function into a generator?", "answers": [
+        { "text": "yield", "correct": true },
+        { "text": "return" },
+        { "text": "async" },
+        { "text": "lambda" } ] },
+      { "text": "What does a is b check?", "answers": [
+        { "text": "Both names refer to the same object", "correct": true },
+        { "text": "The values are equal" },
+        { "text": "Both have the same type" },
+        { "text": "b is a subclass of a" } ] },
+      { "text": "How do you get the last item of the list xs?", "answers": [
+        { "text": "xs[-1]", "correct": true },
+        { "text": "xs[len(xs)]" },
+        { "text": "xs.last()" },
+        { "text": "xs[end]" } ] }
+    ],
+    "javascript": [
+      { "text": "What does typeof null return?", "answers": [
+        { "text": "\"object\"", "correct": true },
+        { "text": "\"null\"" },
+        { "text": "\"undefined\"" },
+        { "text": "\"number\"" } ] },
+      { "text": "What is 0.1 + 0.2 === 0.3?", "answers": [
+        { "text": "false", "correct": true },
+        { "text": "true" },
+        { "text": "NaN" },
+        { "text": "It throws a TypeError" } ] },
+      { "text": "Which declaration can't be reassigned?", "answers": [
+        { "text": "const", "correct": true },
+        { "text": "let" },
+        { "text": "var" },
+        { "text": "function" } ] },
+      { "text": "What does [1, 2, 3].map(x => x * 2) return?", "answers": [
+        { "text": "[2, 4, 6]", "correct": true },
+        { "text": "[1, 2, 3]" },
+        { "text": "12" },
+        { "text": "undefined" } ] },
+      { "text": "What is the difference between == and ===?", "answers": [
+        { "text": "=== doesn't convert types before comparing", "correct": true },
+        { "text": "=== compares references only" },
+        { "text": "There is no difference" },
+        { "text": "== is deprecated" } ] },
+      { "text": "What does NaN === NaN return?", "answers": [
+        { "text": "false", "correct": true },
+        { "text": "true" },
+        { "text": "NaN" },
+        { "text": "undefined" } ] },
+      { "text": "What does Promise.all do if one of the promises rejects?", "answers": [
+        { "text": "Rejects with that error", "correct": true },
+        { "text": "Resolves with the remaining results" },
+        { "text": "Waits forever" },
+        { "text": "Retries the rejected promise" } ] }
+    ],
+    "rust": [
+      { "text": "Which keyword makes a variable mutable?", "answers": [
+        { "text": "mut", "correct": true },
+        { "text": "var" },
+        { "text": "let!" },
+        { "text": "mutable" } ] },
+      { "text": "What happens to s1 after let s2 = s1; when s1 is a String?", "answers": [
+        { "text": "It is moved and can't be used anymore", "correct": true },
+        { "text": "It is deep-copied into s2" },
+        { "text": "Both point to the same string and stay usable" },
+        { "text": "It becomes an empty string" } ] },
+      { "text": "How many mutable references to a value can exist at the same time?", "answers": [
+        { "text": "One", "correct": true },
+        { "text": "Two" },
+        { "text": "Unlimited" },
+        { "text": "None, ever" } ] },
+      { "text": "Which type represents a value that may be absent?", "answers": [
+        { "text": "Option<T>", "correct": true },
+        { "text": "Result<T, E>" },
+        { "text": "Null<T>" },
+        { "text": "Maybe<T>" } ] },
+      { "text": "What does the ? operator do on an Err result?", "answers": [
+        { "text": "Returns the error early from the function", "correct": true },
+        { "text": "Panics" },
+        { "text": "Ignores the error" },
+        { "text": "Retries the call" } ] },
+      { "text": "What does cargo build --release do?", "answers": [
+        { "text": "Builds with optimizations", "correct": true },
+        { "text": "Publishes the crate to crates.io" },
+        { "text": "Runs the tests" },
+        { "text": "Creates a git tag" } ] },
+      { "text": "Which macro prints a line to stdout?", "answers": [
+        { "text": "println!", "correct": true },
+        { "text": "print_line!" },
+        { "text": "echo!" },
+        { "text": "console_log!" } ] }
+    ]
+  }
+}
